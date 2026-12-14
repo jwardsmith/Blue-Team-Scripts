@@ -104,6 +104,7 @@ Website Reconnaissance
 - Xlek: https://xlek.com/
 - Namechk: https://www.namechk.com/
 - WhatsMyName: https://whatsmyname.app/
+- UserSearch: https://usersearch.com/ — Username, email and phone research through public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid.
 - Pipl: https://pipl.com/
 - Pushpin: https://github.com/DakotaNelson/pushpin-web
 
